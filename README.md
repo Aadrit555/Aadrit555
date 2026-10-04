@@ -31,7 +31,6 @@ class Engineer:
         self.current_builds = ["SuperRAG", "HemlockV2", "primordial-void"]
 ```
 
-> *Engineering focus: Designing low-latency retrieval systems, memory-efficient data structures, and deterministic RL training pipelines.*
 
 ---
 
