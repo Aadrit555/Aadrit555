@@ -1,7 +1,6 @@
 <h1 align="center">Hey, I'm Aadrit</h1>
 
 ## 📌 About Me
-- 🎓 B.Tech CSE undergrad at **SRM University AP** (2025–2029) designing, testing, and shipping **ML, AI, backend, and security systems** end to end.
 - 🔬 **Member & Systems/ML Researcher** at **Next Tech Lab AP** (leading ~40 people across live ML/systems projects).
 - 🌱 **Co-Lead & Student Developer Mentor** at **FOSS SRM AP** (affiliated with FOSS United Foundation).
 - 🏆 **Manak Inspire Award (2024)** & **FOSS United JUST A HACKATHON (2025)** recognition.
