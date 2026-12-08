@@ -1,115 +1,63 @@
-<div align="center">
+<h1 align="center">Hey, I'm Aadrit</h1>
 
-  <!-- ==================== HEADER ==================== -->
-  <img width="100%" src="./assets/header.svg" alt="Aadrit Header" />
+## 📌 About Me
+- 🎓 B.Tech CSE undergrad at **SRM University AP** (2025–2029) designing, testing, and shipping **ML, AI, backend, and security systems** end to end.
+- 🔬 **Member & Systems/ML Researcher** at **Next Tech Lab AP** (leading ~40 people across live ML/systems projects).
+- 🌱 **Co-Lead & Student Developer Mentor** at **FOSS SRM AP** (affiliated with FOSS United Foundation).
+- 🏆 **Manak Inspire Award (2024)** & **FOSS United JUST A HACKATHON (2025)** recognition.
+- 🚀 Key builds: [Tune-EM](https://github.com/Aadrit555/tune-em) · [TEZCATL](https://github.com/Aadrit555/we-make-devs-GRAPH_HACKS) · [Primordial Void](https://github.com/Aadrit555/primordial-void) · [Hemlock](https://github.com/Aadrit555/Hemlock) · [SLM](https://github.com/Aadrit555/DidSomethinSLM)
 
-</div>
-
+## 📊 GitHub Stats
 <p align="center">
-  <a href="#about">About</a> &nbsp;•&nbsp;
-  <a href="#current-focus">Current Focus</a> &nbsp;•&nbsp;
-  <a href="#featured-projects">Featured Projects</a> &nbsp;•&nbsp;
-  <a href="#engineering-stack">Engineering Stack</a> &nbsp;•&nbsp;
-  <a href="#github-overview">GitHub Overview</a> &nbsp;•&nbsp;
-  <a href="#contact">Contact</a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aadrit555&theme=transparent" alt="Aadrit555's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=Aadrit555&background=00000000&hide_border=true&ring=8b949e&fire=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&cache_seconds=86400" alt="Aadrit555's GitHub Streak" width="49%" />
 </p>
 
-<div id="about"></div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aadrit555&theme=transparent" alt="Repos per Language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aadrit555&theme=transparent" alt="Most Commit Language" width="49%" />
+</p>
 
-### Hey, I'm [Aadrit](https://github.com/Aadrit555)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aadrit555&theme=transparent" alt="Aadrit555's Activity Graph" />
+</p>
 
-```python
-class Engineer:
-    def __init__(self):
-        self.name = "Aadrit"
-        self.primary_language = "Python"
-        self.focus_areas = [
-            "Information Retrieval & RAG",
-            "Systems Architecture & Cache Mechanics",
-            "Reinforcement Learning & Policy Dynamics",
-        ]
-        self.current_builds = ["SuperRAG", "HemlockV2", "primordial-void"]
-```
+## 🛠️ Languages & Tools
 
+> ## Languages
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="SQL" width="48" height="48" />
+</p>
 
----
+> ## ML & LLMs
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />
+</p>
 
-<div id="current-focus"></div>
+> ## Backend & Web
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
+</p>
 
-### Current Focus
+> ## DevOps, Testing & Systems
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
+</p>
 
-- **Context Retrieval:** Building [**SuperRAG**](https://github.com/Aadrit555/SuperRAG) for multi-source document ingestion and fast query answering.
-- **Systems & Memory:** Measuring cache hit rates and memory latency in [**HemlockV2**](https://github.com/Aadrit555/HemlockV2).
-- **Reinforcement Learning:** Tracking policy divergence and entropy schedules in [**primordial-void**](https://github.com/Aadrit555/primordial-void).
-- **Spatial Data:** Modeling atmospheric datasets with graph networks in [**Weather-Model-Graphs**](https://github.com/Aadrit555/Weather-Model-Graphs).
-
----
-
-<div id="featured-projects"></div>
-
-### Featured Projects
-
-| Project | Architecture & Scope | Core Technologies | Repository |
-| :--- | :--- | :--- | :---: |
-| [**SuperRAG**](https://github.com/Aadrit555/SuperRAG) | Multi-source context retrieval pipeline that parses, indexes, and queries unstructured documents. | `Python` `RAG` `Search` | [Code](https://github.com/Aadrit555/SuperRAG) |
-| [**HemlockV2**](https://github.com/Aadrit555/HemlockV2) | Systems testbed for analyzing CPU cache mechanics, throughput, and memory alignment. | `Systems` `Memory` `Benchmarking` | [Code](https://github.com/Aadrit555/HemlockV2) |
-| [**primordial-void**](https://github.com/Aadrit555/primordial-void) | Reinforcement learning environment analyzing policy stability and gradient dynamics. | `Python` `PyTorch` `RL` | [Code](https://github.com/Aadrit555/primordial-void) |
-| [**Weather-Model-Graphs**](https://github.com/Aadrit555/Weather-Model-Graphs) | Graph representations for spatio-temporal atmospheric modeling and topological inspection. | `Python` `Graphs` `Data Viz` | [Code](https://github.com/Aadrit555/Weather-Model-Graphs) |
-
----
-
-<div id="engineering-stack"></div>
-
-### Engineering Stack
-
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Languages & Scripting** | Python, Bash |
-| **Machine Learning & Search** | PyTorch, Information Retrieval, Vector Embeddings |
-| **Systems & Infrastructure** | Linux, Docker, Redis, Git, Cache Hierarchy |
-| **Quality & Automation** | GitHub Actions, Pre-commit, Static Analysis |
-
-<details>
-  <summary><b>Architecture & Implementation Notes</b></summary>
-  <br/>
-
-  - **Retrieval Architecture:** Evaluating vector indexing trade-offs against sparse lexical retrieval for context-augmented workflows.
-  - **Memory Layouts:** Investigating contiguous buffer allocations versus node-pointer graphs to minimize CPU cache thrashing.
-  - **RL Stability:** Focusing on deterministic seed reproduction, variance reduction techniques, and clipping thresholds.
-
-</details>
-
----
-
-<div id="github-overview"></div>
-
-### GitHub Overview
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aadrit555&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true&bg_color=080B10&title_color=00F5D4&text_color=94A3B8&icon_color=00BBF9" height="175" alt="Aadrit's GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadrit555&layout=compact&langs_count=5&hide_border=true&bg_color=080B10&title_color=00F5D4&text_color=94A3B8&icon_color=00BBF9" height="175" alt="Top Languages" />
-</div>
-
-<br/>
-
----
-
-<div id="contact" align="center">
-
-  <p>
-    <a href="https://github.com/Aadrit555" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-080B10?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" />
-    </a>
-    &nbsp;
-    <a href="mailto:aadrit.yks@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-080B10?style=for-the-badge&logo=gmail&logoColor=00BBF9" alt="Email" />
-    </a>
-  </p>
-
-  <br/>
-
-  <!-- ==================== FOOTER ==================== -->
-  <img width="100%" src="./assets/footer.svg" alt="Footer Wave" />
-
-</div>
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/skaoldi-ntlap" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a>
+  <a href="mailto:aadrit.yks@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" /></a>
+  <a href="https://aadrit.space" target="_blank"><img src="https://img.shields.io/badge/Portfolio-aadrit.space-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="40" /></a>
+</p>
